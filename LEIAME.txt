@@ -1,0 +1,69 @@
+﻿METAMORPHIC FORCE (ARCADE, KONAMI, 1993) - TRADUÇÃO PARA PORTUGUÊS DO BRASIL
+Versão beta 1
+
+Tradução e hacking: anondaniel
+
+
+ESTADO
+------
+beta 1. Testado no MAME e no FinalBurn Neo no PC e jogado em parte no Switch. O final e os créditos ainda não foram vistos em tela.
+
+
+O QUE FOI TRADUZIDO
+-------------------
+- A introdução completa, com os destaques coloridos.
+- APERTE START, ESCOLHA JOGADOR, CONTINUAR? e FIM DE JOGO.
+- VOCE CONSEGUIU!, PARABENS! e ENERGIA EXTRA.
+- As fases de bônus.
+- O final e os cargos dos créditos.
+
+
+LIMITAÇÕES E PENDÊNCIAS
+-----------------------
+- Sem acentos: a fonte do jogo não tem letras acentuadas.
+- Os letreiros que são desenho continuam em inglês (GO, BUT!!, GAME OVER, INSERT COIN, PRESS START), assim como o CREDIT do canto.
+- Menu de serviço, mensagens de erro e aviso de copyright em inglês.
+- Ainda não conferidos em tela: final, FIM DE JOGO, VOCE CONSEGUIU!, créditos e parte dos bônus.
+
+
+QUAL ARQUIVO USAR
+-----------------
+Conjunto "metamrph" (Konami GX224, versão EAA do MAME).
+Os patches mudam os arquivos abaixo. Os demais continuam iguais.
+
+224eaa01.15h  (262144 bytes)
+  original CRC32 30962C2B  SHA-1 AE1B2F92881BB0F386B6A413C1DA507E73C29382
+  depois   CRC32 78E66986  SHA-1 CAF8C8E1EBB74358C73A2D07DF828C4E40FDFD3F
+
+224eaa02.15f  (262144 bytes)
+  original CRC32 E314330A  SHA-1 728A18D604ECA58409551E52B7DC18E2D807700A
+  depois   CRC32 E3A61606  SHA-1 82E9EDE9ECCBA28F8C9BA6E860B86007C8DFA30F
+
+
+COMO APLICAR
+------------
+1. Descompacte o seu metamrph.zip original numa pasta.
+2. Aplique em cada arquivo da lista o patch de mesmo nome que está em patch\.
+   Use o .bps (confere o original) ou o .ips, nunca os dois no mesmo arquivo.
+   Ferramentas: Floating IPS ou ROM Patcher JS.
+3. Confira o CRC32 de cada arquivo com a tabela acima.
+
+
+COMO JOGAR
+----------
+FinalBurn Neo (RetroArch, PC ou Switch):
+- Deixe o metamrph.zip ORIGINAL na sua pasta de jogos.
+- Crie um metamrph.zip só com os arquivos que o patch mudou e coloque em
+  system/fbneo/patched/ (no Switch: /retroarch/cores/system/fbneo/patched/).
+- Deixe ligada a opção "Allow patched romsets" e abra o zip original.
+
+MAME:
+- Compacte todos os arquivos (originais e alterados, sem pasta dentro do zip)
+  como metamrph.zip. O MAME avisa que o checksum é diferente; é esperado.
+
+
+CRÉDITOS
+--------
+tradução e hacking: anondaniel. Jogo original: Konami.
+
+Este pacote não contém a ROM.

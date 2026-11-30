@@ -1,0 +1,8 @@
+# patches vao so no zip da release; nunca ROM no git
+*.zip
+*.bps
+*.ips
+*.bin
+patch/
+para_anexar_4/
+post_romhacking.txt
