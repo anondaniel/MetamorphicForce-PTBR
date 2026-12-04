@@ -1,5 +1,7 @@
 # Metamorphic Force (arcade, Konami, 1993): tradução PT-BR (beta 1)
 
+> Todas as minhas traduções PT-BR: **[anondaniel.github.io](https://anondaniel.github.io)**
+
 Tradução para português brasileiro de **Metamorphic Force** (fliperama, Konami, 1993), o beat 'em up em que os heróis se transformam em feras.
 
 ![telas](imagens/mosaico.png)
